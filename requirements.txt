@@ -1,0 +1,26 @@
+# Core data stack
+pandas==2.2.2
+numpy==1.26.4
+scipy==1.13.1
+
+# Visualization
+matplotlib==3.8.4
+seaborn==0.13.2
+plotly==5.22.0
+
+# Classical ML
+scikit-learn==1.4.2
+xgboost==2.0.3
+imbalanced-learn==0.12.3
+joblib==1.4.2
+
+# Deep learning (MLP)
+tensorflow==2.16.1
+
+# Notebooks
+jupyter==1.0.0
+notebook==7.2.0
+ipykernel==6.29.4
+
+# Streamlit demo app
+streamlit==1.35.0
