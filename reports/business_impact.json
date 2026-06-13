@@ -1,0 +1,12 @@
+{
+  "monthly_churners": 140000,
+  "annual_revenue_at_risk_aed": 168000000.0,
+  "retained_per_month": 168,
+  "retained_per_year": 2016,
+  "revenue_preserved_annual_aed": 4838400.0,
+  "offer_cost_annual_aed": 900000.0,
+  "net_benefit_annual_aed": 3938400.0,
+  "best_model": "MLP",
+  "recall": 0.6951871657754011,
+  "precision": 0.5603448275862069
+}
